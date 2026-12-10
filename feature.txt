@@ -4,3 +4,4 @@ Testing rebase and merge - Part 1
 Testing rebase and merge - Part 2Rebase testing part 1
 Rebase testing part 2
 Rebase verification step 1
+Rebase verification step 2
